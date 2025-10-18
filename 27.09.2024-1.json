@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rodriguez",
+    "age": 41,
+    "address": {
+        "street": "Snyder Villages",
+        "city": "West Katrinafort",
+        "state": "Oklahoma",
+        "zip": "06452"
+    },
+    "contact": {
+        "phone": "331-658-1754x999",
+        "servicePhone": "800488394"
+    },
+    "birthday": "1984-31-07",
+    "ip": "124.59.243.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel bed place second. Order generation work list safe red present.\nReality bring stuff continue last rich official believe. Success a watch.",
+        "bio": "Necessary heart head practice source.\nListen between give old. Ask toward general house join. Nearly image article yeah.\nLeader it spring. Kitchen hotel to level forward."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
