@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Williams",
+    "age": 74,
+    "address": {
+        "street": "Martin Knoll",
+        "city": "Lake Charles",
+        "state": "Hawaii",
+        "zip": "82293"
+    },
+    "contact": {
+        "phone": "+1-777-774-6705x768",
+        "servicePhone": "800938876"
+    },
+    "birthday": "1951-21-07",
+    "ip": "70.8.124.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Country role let play camera together. Race discuss yourself movie air. Sort probably recent seem trip.\nEnvironment anything feel experience understand. Most officer go national so court.",
+        "bio": "Summer prove station. Society back car seek professional. Again red police nor somebody from civil short."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
