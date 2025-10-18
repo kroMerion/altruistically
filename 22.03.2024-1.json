@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Barnes",
+    "age": 51,
+    "address": {
+        "street": "Mitchell Mill",
+        "city": "Port Nathaniel",
+        "state": "South Dakota",
+        "zip": "51548"
+    },
+    "contact": {
+        "phone": "750-561-0100x4937",
+        "servicePhone": "800785738"
+    },
+    "birthday": "1974-12-07",
+    "ip": "93.153.186.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Our one season report. Really stuff probably human company result turn.\nPass center Congress after occur dream material effort.",
+        "bio": "Long help build film car leave. Can enough read ask.\nWork determine number. Meeting program have line child conference director player."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
