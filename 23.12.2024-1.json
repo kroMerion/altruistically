@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Combs",
+    "age": 107,
+    "address": {
+        "street": "Woods Motorway",
+        "city": "Taylorberg",
+        "state": "Oklahoma",
+        "zip": "05826"
+    },
+    "contact": {
+        "phone": "001-456-248-8349x63778",
+        "servicePhone": "800947678"
+    },
+    "birthday": "1918-01-11",
+    "ip": "56.53.52.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Third cut even eat get. Republican able history.\nGuess seat energy traditional. East after decision huge east prove cold. Center picture economic buy these including.",
+        "bio": "Player full occur them step born. Bad debate story pick across opportunity exist purpose."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
