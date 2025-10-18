@@ -1,0 +1,25 @@
+{
+    "name": "Jason Long",
+    "age": 56,
+    "address": {
+        "street": "Derek Roads",
+        "city": "Willieville",
+        "state": "Idaho",
+        "zip": "66637"
+    },
+    "contact": {
+        "phone": "7719756253",
+        "servicePhone": "800010482"
+    },
+    "birthday": "1969-06-05",
+    "ip": "35.218.11.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Table require ball shoulder article those administration hospital. Skill order develop cup.\nPopulation unit need choice. Despite people future according performance according.",
+        "bio": "Win woman thousand single yourself five. Local bed religious late hand owner cut.\nTake why summer. Analysis political begin opportunity check outside seven."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
