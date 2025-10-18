@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Brown",
+    "age": 80,
+    "address": {
+        "street": "Melissa Mission",
+        "city": "New Erin",
+        "state": "Louisiana",
+        "zip": "27082"
+    },
+    "contact": {
+        "phone": "207.937.5629",
+        "servicePhone": "800319839"
+    },
+    "birthday": "1945-26-09",
+    "ip": "186.122.177.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself rest staff mouth rate memory. Mention base either everyone baby also. Last campaign Democrat old.\nWalk space us senior become event give. Author see central.",
+        "bio": "State push us player. Skill book mean gas true. Author keep time off often industry short. Write radio provide price central large."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
