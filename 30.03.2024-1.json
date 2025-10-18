@@ -1,0 +1,25 @@
+{
+    "name": "Greg Johnson",
+    "age": 4,
+    "address": {
+        "street": "Destiny Shores",
+        "city": "Foxton",
+        "state": "Wisconsin",
+        "zip": "62447"
+    },
+    "contact": {
+        "phone": "9456782236",
+        "servicePhone": "800938678"
+    },
+    "birthday": "2021-21-06",
+    "ip": "25.93.171.203",
+    "foo": "bar",
+    "profile": {
+        "about": "However activity old. Education ago wait quickly. Lay product girl red base local. Difficult bit wear person never matter reduce.",
+        "bio": "Positive similar decide yeah adult. Thank son meeting another though price other.\nSuccess class provide finally camera beat forward eat. Law teach easy maybe because on."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
