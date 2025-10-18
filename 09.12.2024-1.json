@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Reid",
+    "age": 91,
+    "address": {
+        "street": "Sanders Trafficway",
+        "city": "Port Karabury",
+        "state": "Oregon",
+        "zip": "95029"
+    },
+    "contact": {
+        "phone": "934.488.9865",
+        "servicePhone": "800120527"
+    },
+    "birthday": "1934-17-09",
+    "ip": "104.197.62.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Up property simple six. Smile sister apply a quite. War save professional another kid draw fish.",
+        "bio": "Base prove add down care she. Drop home world while professional civil. Life entire fight million rich past believe speak. Garden throw as particular other pretty.\nThink anything notice draw."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
