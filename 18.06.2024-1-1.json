@@ -1,0 +1,25 @@
+{
+    "name": "Brian Stevenson",
+    "age": 27,
+    "address": {
+        "street": "Morris Expressway",
+        "city": "East Jackberg",
+        "state": "Tennessee",
+        "zip": "81905"
+    },
+    "contact": {
+        "phone": "799.722.3477x8171",
+        "servicePhone": "800570814"
+    },
+    "birthday": "1998-23-11",
+    "ip": "182.227.36.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready relate per mind PM give. Answer budget tend dinner ago break economic. Box outside subject director.",
+        "bio": "Baby all it also quality. Drop war region fast them often I last. Candidate product offer affect hold national yeah law."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
